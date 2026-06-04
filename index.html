@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Bucin 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Hati-hati animations -->
+    <div class="hearts-bg" id="heartsContainer"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">💕</div>
+            <h1>Website Bucin 🔥</h1>
+            <p class="tagline">For all the lovers out there ❤️</p>
+        </div>
+
+        <!-- Card 1: Calculator Jodoh -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h2>💘 Calculator Jodoh</h2>
+            <p class="card-desc">Masukkan nama kalian berdua:</p>
+            <div class="input-group">
+                <input type="text" id="name1" placeholder="Nama kamu...">
+                <span class="heart-icon">💕</span>
+                <input type="text" id="name2" placeholder="Nama doi/crush...">
+            </div>
+            <button class="btn btn-primary" onclick="hitungJodoh()">
+                <i class="fas fa-heart"></i> Hitung Rasa CINTA
+            </button>
+            
+            <div class="result" id="resultJodoh">
+                <div class="result-score" id="scoreJodoh">0%</div>
+                <div class="result-message" id="messageJodoh"></div>
+            </div>
+        </div>
+
+        <!-- Card 2: Random Quote -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fas fa-quote-left"></i>
+            </div>
+            <h2>💌 Quote Bucin</h2>
+            <div class="quote-box">
+                <p class="quote-text" id="quoteText">Klik tombol bawah untuk dapat quote bucin! ✨</p>
+            </div>
+            <button class="btn btn-secondary" onclick="acakQuote()">
+                <i class="fas fa-random"></i> Acak Quote
+            </button>
+        </div>
+
+        <!-- Card 3: Tes Jodoh -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fas fa-bullseye"></i>
+            </div>
+            <h2>🎯 Aku yang buat siapa? 发見?</h2>
+            <p class="card-desc">Siapa yang buat kamu klepek-klepek?</p>
+            <input type="text" id="crushName" placeholder="Nama crush kamu...">
+            <button class="btn btn-primary" onclick="tesJodoh()">
+                <i class="fas fa-check"></i> Tes Sekarang
+            </button>
+            
+            <div class="result" id="resultTes">
+                <div class="result-score" id="scoreTes">-</div>
+                <div class="result-message" id="messageTes"></div>
+            </div>
+        </div>
+
+        <!-- Card 4: Garing Meter -->
+        <div class="card">
+            <div class="card-icon">
+                <i class="fas fa-laugh-squint"></i>
+            </div>
+            <h2>🎵 Garing Meter</h2>
+            <p class="card-desc">Se-garing apa kamu nih?</p>
+            <button class="btn btn-secondary" onclick="ukurGaring()">
+                <i class="fas fa-ruler"></i> Ukur Sekarang
+            </button>
+            
+            <div class="result" id="resultGaring">
+                <div class="result-score" id="scoreGaring">0%</div>
+                <div class="result-message" id="messageGaring"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Made with 💕 for para buciners 🥰</p>
+            <p class="copyright">© 2024 Website Bucin</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
